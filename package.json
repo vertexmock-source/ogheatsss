@@ -1,9 +1,0 @@
-{
-  "name": "og-heats-store",
-  "private": true,
-  "type": "module",
-  "dependencies": {
-    "@vercel/blob": "^2.0.0",
-    "jose": "^6.0.0"
-  }
-}
